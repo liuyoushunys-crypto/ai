@@ -1,0 +1,13 @@
+ .App {
+  text-align: center;
+  padding: 20px;
+}
+
+output {
+  margin-top: 20px;
+  text-align: left;
+  background: #2d2d2d;
+  color: #aaffaa;
+  padding: 10px;
+  border-radius: 4px;
+}
