@@ -1,0 +1,28 @@
+{
+  "feeds": [
+    {
+      "name": "AI Low‑Code",
+      "url": "https://news.google.com/rss/search?q=AI%20low-code%20platform&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    },
+    {
+      "name": "NVIDIA NIM",
+      "url": "https://news.google.com/rss/search?q=NVIDIA%20NIM&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    },
+    {
+      "name": "React",
+      "url": "https://news.google.com/rss/search?q=React%20latest&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    },
+    {
+      "name": "FastAPI",
+      "url": "https://news.google.com/rss/search?q=FastAPI%20update&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    },
+    {
+      "name": "Docker",
+      "url": "https://news.google.com/rss/search?q=Docker%20release&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    },
+    {
+      "name": "GitHub Releases",
+      "url": "https://github.com/nvidia/nim/releases.atom"
+    }
+  ]
+}

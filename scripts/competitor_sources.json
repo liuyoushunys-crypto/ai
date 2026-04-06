@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {"name": "LangChain", "type": "github", "url": "https://github.com/hwchase17/langchain"},
+    {"name": "Haystack", "type": "github", "url": "https://github.com/deepset-ai/haystack"},
+    {"name": "AutoGPT", "type": "github", "url": "https://github.com/Significant-Gravitas/AutoGPT"},
+    {"name": "OpenAI Docs", "type": "doc", "url": "https://platform.openai.com/docs"},
+    {"name": "Claude Docs", "type": "doc", "url": "https://docs.anthropic.com/claude/reference"},
+    {"name": "AI low‑code news", "type": "news", "url": "https://news.google.com/rss/search?q=AI%20low-code%20platform&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"}
+  ]
+}
